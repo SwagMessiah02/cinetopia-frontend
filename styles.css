@@ -5,15 +5,75 @@
   list-style: none;
   border: 0;
 }
-header {
+
+body {
+  background-color: oklch(21% 0.034 264.665);
+}
+
+button {
+  all: unset;
+  cursor: pointer;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+}
+
+button:hover,
+select:hover,
+input:hover {
+  color: rgba(255, 255, 255, 0.691);
+}
+
+.headerleft,
+.headerrigth,
+.headermid {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+/* Header of page */
+.principalheader {
+  height: 85px;
   background-color: black;
-  padding: 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 0px 80px 0px 80px;
 }
 
-#Headerbutton {
+.headerlogo {
+  width: 120px;
+}
+
+.stateselector {
+  background-color: rgb(22, 22, 22);
+  padding: 7px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 50px;
+  color: rgb(255, 255, 255);
+  border: 2px solid;
+  border-color: oklch(37% 0.013 285.805);
+  appearance: none;
+}
+
+.busca {
+  background-color: rgb(22, 22, 22);
+  padding: 7px 10px;
+  text-align: left;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 50px;
+  color: rgb(255, 255, 255);
+  border: 2px solid;
+  border-color: oklch(37% 0.013 285.805);
+}
+
+.headerbutton {
   background-color: #ffdc59;
   border: none;
   padding: 7px 20px;
@@ -26,8 +86,9 @@ header {
   color: black;
 }
 
-#stateselector {
-  background-color: black;
+.headerbutton:hover {
+  background-color: #ff944e;
+  border: none;
   padding: 7px 20px;
   text-align: center;
   text-decoration: none;
@@ -35,17 +96,5 @@ header {
   font-size: 16px;
   cursor: pointer;
   border-radius: 50px;
-  color: rgb(255, 255, 255);
-}
-
-#imgcinetopialogowithe {
-  width: 100px;
-}
-
-button {
-  all: unset;
-  cursor: pointer;
-  color: white;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 13px;
+  color: black;
 }
