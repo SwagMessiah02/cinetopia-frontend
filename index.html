@@ -3,43 +3,154 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cinetopia</title>
+    <title>Cinetopia – Catálogo de sentimentos!</title>
+    <link rel="icon" href="images/Cine_Logo.png" sizes="any" />
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
+    <header class="principalheader" id="principalheader">
+      <div class="headerleft" id="headerleft">
+        <img
+          class="headerlogo"
+          id="headerlogo"
+          src="images/Cinetopia_Withe_Logo.png"
+          alt="Cinetopia Logo"
+        />
+
+        <select class="stateselector" id="stateselector">
+          <option>São Paulo</option>
+          <option>Alagoas</option>
+          <option>Bahia</option>
+          <option>Ceará</option>
+        </select>
+      </div>
+
+      <div class="headermid" id="headermid">
+        <button class="emcartaz" id="emcartaz">EM CARTAZ</button>
+        <button class="embreve" id="embreve">EM BREVE</button>
+      </div>
+
+      <div class="headerrigth" id="headerrigth">
+        <input
+          type="text"
+          class="busca"
+          id="busca"
+          placeholder="Pesquise seu filme"
+        />
+        <button class="headerbutton" id="headerbutton">Entrar</button>
+      </div>
+    </header>
+
     <main>
-      <header class="principalheader" id="principalheader">
-        <div class="headerleft" id="headerleft">
+      <section>
+        <div class="emcartazdiv" id="emcartazdiv">
+          <h2 class="titulo-em-cartaz" id="titulo-em-cartaz">Em Cartaz</h2>
           <img
-            class="headerlogo"
-            id="headerlogo"
-            src="images/Cinetopia_Withe_Logo.png"
-            alt="Cinetopia Logo"
+            alt="awwor-em-cartaz"
+            class="arrow"
+            id="arrow"
+            src="images/arrow-right-square-svgrepo-com.svg"
           />
-
-          <select class="stateselector" id="stateselector">
-            <option>São Paulo</option>
-            <option>Alagoas</option>
-            <option>Bahia</option>
-            <option>Ceará</option>
-          </select>
         </div>
 
-        <div class="headermid" id="headermid">
-          <button class="emcartaz" id="emcartaz">EM CARTAZ</button>
-          <button class="embreve" id="embreve">EM BREVE</button>
+        <div class="cards" id="cards">
+          <div>
+            <img
+              alt="Duna-parte-tres"
+              class="capafilm"
+              src="images/Duna_Capa.jpg"
+            />
+            <h4 class="filmtitle">Duna: Parte Três</h4>
+          </div>
+          <div>
+            <img
+              alt="Duna-parte-tres"
+              class="capafilm"
+              src="images/Duna_Capa.jpg"
+            />
+            <h4 class="filmtitle">Duna: Parte Três</h4>
+          </div>
+          <div>
+            <img
+              alt="Duna-parte-tres"
+              class="capafilm"
+              src="images/Duna_Capa.jpg"
+            />
+            <h4 class="filmtitle">Duna: Parte Três</h4>
+          </div>
+          <div>
+            <img
+              alt="Duna-parte-tres"
+              class="capafilm"
+              src="images/Duna_Capa.jpg"
+            />
+            <h4 class="filmtitle">Duna: Parte Três</h4>
+          </div>
+          <div>
+            <img
+              alt="Duna-parte-tres"
+              class="capafilm"
+              src="images/Duna_Capa.jpg"
+            />
+            <h4 class="filmtitle">Duna: Parte Três</h4>
+          </div>
         </div>
+      </section>
 
-        <div class="headerrigth" id="headerrigth">
-          <input
-            type="text"
-            class="busca"
-            id="busca"
-            placeholder="Pesquise seu filme"
+      <section>
+        <div class="embrevediv" id="embrevediv">
+          <h2 class="titulo-em-cartaz" id="titulo-em-cartaz">Em Breve</h2>
+          <img
+            alt="awwor-em-cartaz"
+            class="arrow"
+            id="arrow"
+            src="images/arrow-right-square-svgrepo-com.svg"
           />
-          <button class="headerbutton" id="headerbutton">Entrar</button>
         </div>
-      </header>
+
+        <div class="cards" id="cards">
+          <div>
+            <img
+              alt="Duna-parte-tres"
+              class="capafilm"
+              src="images/Duna_Capa.jpg"
+            />
+            <h4 class="filmtitle">Duna: Parte Três</h4>
+          </div>
+          <div>
+            <img
+              alt="Duna-parte-tres"
+              class="capafilm"
+              src="images/Duna_Capa.jpg"
+            />
+            <h4 class="filmtitle">Duna: Parte Três</h4>
+          </div>
+          <div>
+            <img
+              alt="Duna-parte-tres"
+              class="capafilm"
+              src="images/Duna_Capa.jpg"
+            />
+            <h4 class="filmtitle">Duna: Parte Três</h4>
+          </div>
+          <div>
+            <img
+              alt="Duna-parte-tres"
+              class="capafilm"
+              src="images/Duna_Capa.jpg"
+            />
+            <h4 class="filmtitle">Duna: Parte Três</h4>
+          </div>
+          <div>
+            <img
+              alt="Duna-parte-tres"
+              class="capafilm"
+              src="images/Duna_Capa.jpg"
+            />
+            <h4 class="filmtitle">Duna: Parte Três</h4>
+          </div>
+        </div>
+      </section>
     </main>
   </body>
 </html>
