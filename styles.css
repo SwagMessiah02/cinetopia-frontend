@@ -3,7 +3,6 @@
   margin: 0;
   vertical-align: baseline;
   list-style: none;
-  border: 0;
 }
 
 body {
@@ -24,6 +23,8 @@ input:hover {
   color: rgba(255, 255, 255, 0.691);
 }
 
+/* Header of page */
+
 .headerleft,
 .headerrigth,
 .headermid {
@@ -31,7 +32,7 @@ input:hover {
   gap: 40px;
   align-items: center;
 }
-/* Header of page */
+
 .principalheader {
   height: 85px;
   background-color: black;
@@ -42,7 +43,7 @@ input:hover {
 }
 
 .headerlogo {
-  width: 120px;
+  width: 140px;
 }
 
 .stateselector {
@@ -66,7 +67,6 @@ input:hover {
   text-align: left;
   display: inline-block;
   font-size: 16px;
-  cursor: pointer;
   border-radius: 50px;
   color: rgb(255, 255, 255);
   border: 2px solid;
@@ -74,8 +74,9 @@ input:hover {
 }
 
 .headerbutton {
-  background-color: #ffdc59;
-  border: none;
+  background: linear-gradient(90deg, #ffdc59, #ff944e);
+  border: 2px solid;
+  border-color: #ff944e;
   padding: 7px 20px;
   text-align: center;
   text-decoration: none;
@@ -88,13 +89,50 @@ input:hover {
 
 .headerbutton:hover {
   background-color: #ff944e;
-  border: none;
-  padding: 7px 20px;
-  text-align: center;
-  text-decoration: none;
-  display: inline-block;
-  font-size: 16px;
+  border-color: #ffdc59;
+  color: #ffdc59;
+}
+
+/* card film */
+
+.capafilm {
+  width: 150px;
+  border-radius: 10px;
+}
+
+.titulo-em-cartaz {
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+.arrow {
   cursor: pointer;
-  border-radius: 50px;
-  color: black;
+  width: 20px;
+}
+
+main {
+  padding: 10px 180px 10px 180px;
+}
+
+.emcartazdiv {
+  display: flex;
+  gap: 10px;
+  padding: 20px 0px 20px 0px;
+}
+
+.filmtitle {
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-top: 5px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.embrevediv {
+  display: flex;
+  gap: 10px;
+  padding: 45px 0px 20px 0px;
 }
