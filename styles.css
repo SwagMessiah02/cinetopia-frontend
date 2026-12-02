@@ -1,152 +1,101 @@
-* {
-  padding: 0;
-  margin: 0;
-  vertical-align: baseline;
-  list-style: none;
-}
+/* Bootstrap cuida de reset, grid, navbar, forms e botões.
+   Aqui ficam só as customizações da identidade Cinetopia. */
 
 body {
-  background-color: oklch(21% 0.034 264.665);
-}
-
-button {
-  all: unset;
-  cursor: pointer;
-  color: white;
+  background: linear-gradient(
+    135deg,
+    oklch(21% 0.034 264.665) 0%,
+    oklch(16% 0.04 280) 60%,
+    oklch(20% 0.05 40) 100%
+  );
+  background-attachment: fixed;
+  min-height: 100vh;
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 13px;
 }
 
-button:hover,
-select:hover,
-input:hover {
-  color: rgba(255, 255, 255, 0.691);
-}
-
-/* Header of page */
-
-.headerleft,
-.headerrigth,
-.headermid {
-  display: flex;
-  gap: 40px;
-  align-items: center;
-}
-
+/* Header */
 .principalheader {
-  height: 85px;
-  background-color: black;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 0px 80px 0px 80px;
+  min-height: 85px;
+  background-color: oklch(13% 0.028 261.692);
 }
 
 .headerlogo {
   width: 140px;
 }
 
-.stateselector {
-  background-color: rgb(22, 22, 22);
-  padding: 7px 20px;
-  text-align: center;
-  text-decoration: none;
-  display: inline-block;
+.nav-link {
   font-size: 13px;
-  cursor: pointer;
-  border-radius: 50px;
-  color: rgb(255, 255, 255);
-  border: 2px solid;
-  border-color: oklch(37% 0.013 285.805);
-  appearance: none;
+  color: #fff;
 }
 
-.busca {
+.nav-link:hover,
+.nav-link.active {
+  color: rgba(255, 255, 255, 0.691);
+}
+
+.campo-escuro {
   background-color: rgb(22, 22, 22);
-  padding: 7px 10px;
-  text-align: left;
-  display: inline-block;
-  font-size: 16px;
-  border-radius: 50px;
-  color: rgb(255, 255, 255);
-  border: 2px solid;
-  border-color: oklch(37% 0.013 285.805);
+  border: 2px solid oklch(37% 0.013 285.805);
+  color: #fff;
 }
 
-.headerbutton {
-  background: linear-gradient(90deg, #ffdc59, #ff944e);
-  border: 2px solid;
+.campo-escuro:focus {
+  background-color: rgb(22, 22, 22);
+  color: #fff;
   border-color: #ff944e;
-  padding: 7px 20px;
-  text-align: center;
-  text-decoration: none;
-  display: inline-block;
-  font-size: 16px;
-  cursor: pointer;
-  border-radius: 50px;
-  color: black;
+  box-shadow: 0 0 0 0.2rem rgba(255, 148, 78, 0.25);
 }
 
-.headerbutton:hover {
-  background-color: #ff944e;
+.btn-entrar {
+  background: linear-gradient(90deg, #ffdc59, #ff944e);
+  border: 2px solid #ff944e;
+  color: #000;
+}
+
+.btn-entrar:hover,
+.btn-entrar:focus-visible {
+  background: #ff944e;
   border-color: #ffdc59;
   color: #ffdc59;
 }
 
-/* card film */
-
-.capafilm {
-  width: 120px;
-  border-radius: 10px;
-}
-
+/* Seções */
 .titulo-secao {
-  font-family: Arial, Helvetica, sans-serif;
-  color: white;
+  color: #fff;
 }
 
 .arrow {
-  cursor: pointer;
   width: 20px;
 }
 
-main {
-  padding: 10px 180px 10px 180px;
+/* Cards */
+.card-filme {
+  width: 120px;
+  transition: transform 0.2s ease;
+  cursor: pointer;
 }
 
-.emcartazdiv {
-  display: flex;
-  gap: 10px;
-  padding: 20px 0px 20px 0px;
+.card-filme:hover {
+  transform: translateY(-6px);
+}
+
+.capafilm {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
 }
 
 .filmtitle {
   color: oklch(86.9% 0.022 252.894);
-  font-family: Arial, Helvetica, sans-serif;
   padding-top: 6px;
   font-size: 14px;
-  font-style: normal;
-  font-weight: 100;
-  cursor: pointer;
+  font-weight: 300;
 }
 
-.cards {
-  display: flex;
-  gap: 20px;
-  cursor: pointer;
-}
-
-.embrevediv {
-  display: flex;
-  gap: 10px;
-  padding: 45px 0px 20px 0px;
-}
-
-.card {
-  width: 120px;
-}
-
-.capafilm {
-  height: 180px;
-  object-fit: cover;
+@media (prefers-reduced-motion: reduce) {
+  .card-filme {
+    transition: none;
+  }
 }
