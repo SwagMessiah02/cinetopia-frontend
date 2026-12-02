@@ -2,16 +2,19 @@ const emCartaz = [
   {
     titulo: "Duna: Parte Três",
     capa: "images/Duna_Capa.jpg",
+    banner: "images/banners/Duna_Banner.jpg",
     categoria: "Ação",
   },
   {
     titulo: "Batman: O Cavaleiro das Trevas",
     capa: "images/The_Dark_Knight.jpg",
+    banner: "images/banners/Batman_Banner.jpg",
     categoria: "Ação",
   },
   {
     titulo: "Django Livre",
     capa: "images/Capa_Django_.jpg",
+    banner: "images/banners/Django_Banner.jpg",
     categoria: "Ação",
   },
 ];
@@ -29,22 +32,20 @@ const emBreve = [
   },
 ];
 
+// Cada card vira uma coluna do grid do Bootstrap (o tamanho vem do row-cols-* no HTML)
 function criarCard(filme) {
   return `
-    <div class="card">
-      <img class="capafilm" src="${filme.capa}" alt="Capa do filme ${filme.titulo}" />
-      <h4 class="filmtitle">${filme.titulo}</h4>
+    <div class="col-auto">
+      <div class="card-filme">
+        <img class="capafilm" src="${filme.capa}" alt="Capa do filme ${filme.titulo}" />
+        <h3 class="filmtitle">${filme.titulo}</h3>
+      </div>
     </div>
   `;
 }
 
 function mostrarFilmes(lista, idDaDiv) {
-  const div = document.getElementById(idDaDiv);
-  div.innerHTML = "";
-
-  for (const filme of lista) {
-    div.innerHTML += criarCard(filme);
-  }
+  document.getElementById(idDaDiv).innerHTML = lista.map(criarCard).join("");
 }
 
 mostrarFilmes(emCartaz, "cards-em-cartaz");
